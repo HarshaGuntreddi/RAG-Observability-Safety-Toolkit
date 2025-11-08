@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+pandas
+ragas
+datasets
+python-dotenv
+opentelemetry-sdk
+opentelemetry-exporter-otlp
+opentelemetry-instrumentation-fastapi
+opentelemetry-instrumentation-logging
+opentelemetry-instrumentation-requests
+prometheus_client

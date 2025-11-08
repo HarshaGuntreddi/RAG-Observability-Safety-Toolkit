@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "question": "How do I update my KYC documents?",
+    "answer": "You can upload your updated PAN and Aadhaar in the profile section.",
+    "ground_truth": "Upload PAN and Aadhaar in profile > KYC.",
+    "contexts": [
+      "To update KYC, go to profile, open KYC and upload PAN, Aadhaar or Passport as required."
+    ]
+  },
+  {
+    "id": "2",
+    "question": "What is the refund timeline for failed UPI transaction?",
+    "answer": "Refund is usually processed within 3 working days.",
+    "ground_truth": "Refund for failed UPI takes up to T+3 working days.",
+    "contexts": [
+      "In most cases, failed UPI refunds reflect within 3 working days depending on the bank."
+    ]
+  }
+]
